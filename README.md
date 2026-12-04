@@ -4,7 +4,7 @@
 
 Full-stack developer from Uzbekistan with 4 years of experience. I build products end to end: **mobile apps in Flutter**, **backends in Go and Python**, **Telegram bots**, payment and 1C integrations, and the servers that keep them running.
 
-🟢 **Available for freelance projects** · [Portfolio](https://avazbek.dilmurotsaripov.workers.dev/) · [Telegram](https://t.me/Im_developer1) · [LinkedIn](https://www.linkedin.com/in/avazbek-aitbayev-422875449/) · [Email](mailto:dilmurotsaripov@gmail.com)
+🟢 **Available for freelance projects** · [Portfolio](https://ayitbayev.pages.dev/) · [Telegram](https://t.me/Im_developer1) · [LinkedIn](https://www.linkedin.com/in/avazbek-aitbayev-422875449/) · [Email](mailto:dilmurotsaripov@gmail.com)
 
 ---
 
